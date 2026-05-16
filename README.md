@@ -1,4 +1,4 @@
-# AI-Based Crop Disease Identification System
+ AI-Based Crop Disease Identification System
 
 An end‑to‑end web app for detecting crop diseases from images, text symptoms, and voice inputs, with report storage and history.
 
